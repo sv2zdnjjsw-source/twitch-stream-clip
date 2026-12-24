@@ -1,0 +1,24 @@
+{
+ "clips": [
+  {
+   "id": "c1",
+   "look": "TTv2nc",
+   "title": "FANUM BECAME [JASON] IN GTA 6",
+   "type": "A7",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 20.6,
+     "to": 22.3
+    },
+    {
+     "from": 15.0,
+     "to": 25.0
+    }
+   ],
+   "zooms": [],
+   "payoff": 10,
+   "why": "proven clip"
+  }
+ ]
+}

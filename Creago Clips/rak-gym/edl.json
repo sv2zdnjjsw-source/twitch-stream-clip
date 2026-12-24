@@ -1,0 +1,20 @@
+{
+ "clips": [
+  {
+   "id": "c1",
+   "look": "TTfullC",
+   "title": "RAKAI TRIED A [BACKFLIP] FOR THE FIRST TIME",
+   "type": "A7",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 0.0,
+     "to": 26.0
+    }
+   ],
+   "zooms": [],
+   "payoff": 18,
+   "why": "top 7d clip"
+  }
+ ]
+}

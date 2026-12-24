@@ -1,0 +1,20 @@
+{
+ "platform": "twitch",
+ "url": "https://www.twitch.tv/videos/2943761011",
+ "login": "2xrakai",
+ "fetched_at": 1795920528.915696,
+ "title": "NEW HOUSE REVEAL",
+ "channel": "2xRaKai",
+ "channel_handle": "2xrakai",
+ "live": true,
+ "start_ts": 1795907909,
+ "kind": "vod",
+ "vod_id": "2943761011",
+ "live_url": "https://www.twitch.tv/2xrakai",
+ "duration": 12622.931793689728,
+ "created": 1795915637.1712902,
+ "link": "https://www.twitch.tv/2xrakai",
+ "chat_recording": false,
+ "chat_pid": 194,
+ "cam": null
+}

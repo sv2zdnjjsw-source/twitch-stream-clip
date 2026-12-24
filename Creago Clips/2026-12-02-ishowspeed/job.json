@@ -1,0 +1,17 @@
+{
+ "platform": "twitch",
+ "url": "https://www.twitch.tv/videos/2947160541",
+ "vod_id": "2947160541",
+ "fetched_at": 1796233479.7051122,
+ "kind": "vod",
+ "id": "2947160541",
+ "title": "HUGE ANNOUNCEMENT.",
+ "channel": "IShowSpeed",
+ "channel_handle": "ishowspeed",
+ "live": false,
+ "start_ts": 1796227254,
+ "duration": 1608,
+ "created": 1796233487.3216236,
+ "link": "https://www.twitch.tv/videos/2947160541",
+ "cam": null
+}

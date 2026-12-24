@@ -1,0 +1,20 @@
+{
+ "clips": [
+  {
+   "id": "c1",
+   "look": "TTfullC",
+   "title": "YUGI WANTS TO [BOX] JASON",
+   "type": "A7",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 1.4,
+     "to": 13.7
+    }
+   ],
+   "zooms": [],
+   "payoff": 2.5,
+   "why": "Yugi challenges Jason to a boxing match"
+  }
+ ]
+}

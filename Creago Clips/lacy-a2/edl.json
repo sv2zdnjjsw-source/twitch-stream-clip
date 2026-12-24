@@ -1,0 +1,20 @@
+{
+ "clips": [
+  {
+   "id": "c1",
+   "look": "TTwholeC",
+   "title": "LACY OPENED HIS [CHRISTMAS GIFTS]",
+   "type": "A7",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 0.0,
+     "to": 57.0
+    }
+   ],
+   "zooms": [],
+   "payoff": 48,
+   "why": "top 7d clip"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "clips": [
+  {
+   "id": "c1",
+   "look": "TTwholeC",
+   "title": "MARVEL'S BOSS PULLED UP ON [KAI]",
+   "type": "A7",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 24.0,
+     "to": 26.5
+    },
+    {
+     "from": 3.3,
+     "to": 12.0
+    },
+    {
+     "from": 18.7,
+     "to": 33.3
+    }
+   ],
+   "zooms": [],
+   "payoff": 14,
+   "why": "proven clip"
+  }
+ ]
+}

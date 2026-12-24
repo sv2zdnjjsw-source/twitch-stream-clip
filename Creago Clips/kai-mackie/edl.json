@@ -1,0 +1,28 @@
+{
+ "clips": [
+  {
+   "id": "c1",
+   "look": "TTwholeC",
+   "title": "KAI TOLD CAPTAIN AMERICA [THIS]",
+   "type": "A7",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 49.3,
+     "to": 52.0
+    },
+    {
+     "from": 21.9,
+     "to": 28.9
+    },
+    {
+     "from": 44.0,
+     "to": 58.2
+    }
+   ],
+   "zooms": [],
+   "payoff": 10,
+   "why": "proven clip"
+  }
+ ]
+}

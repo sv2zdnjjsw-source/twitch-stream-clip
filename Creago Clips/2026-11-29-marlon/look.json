@@ -1,0 +1,15 @@
+{
+ "name": "A",
+ "label": "Streamer on top, game below",
+ "note": "What most clipping campaign briefs ask for (facecam above the gameplay).",
+ "layout": "stack_cam_top",
+ "split": 680,
+ "heading": {
+  "style": "box",
+  "y": "seam"
+ },
+ "captions": {
+  "on": false,
+  "y": 1300
+ }
+}

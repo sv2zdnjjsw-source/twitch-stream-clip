@@ -1,0 +1,22 @@
+{
+ "platform": "twitch",
+ "url": "https://www.twitch.tv/videos/2947692748",
+ "vod_id": "2947692748",
+ "fetched_at": 1796282593.6125383,
+ "kind": "vod",
+ "id": "2947692748",
+ "title": "🟨LOSING MY MIND🟨",
+ "channel": "caseoh_",
+ "channel_handle": "caseoh_",
+ "live": false,
+ "start_ts": 1796267065,
+ "duration": 14165,
+ "created": 1796282600.6961286,
+ "link": "https://www.twitch.tv/videos/2947692748",
+ "cam": [
+  0,
+  137,
+  404,
+  298
+ ]
+}

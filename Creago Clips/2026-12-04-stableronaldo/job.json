@@ -1,0 +1,23 @@
+{
+ "platform": "twitch",
+ "url": "https://www.twitch.tv/videos/2948259063",
+ "vod_id": "2948259063",
+ "fetched_at": 1796406266.6830454,
+ "kind": "vod",
+ "id": "2948259063",
+ "title": "🟥 GAME DAY 🟥 WE HERE 🟥 VEGAS TOMORROW 🟥 JOIN ASAP 🟥 SPOTIFY WRAPPED 🟥 WE HERE 🟥 YAY 🟥  [twitter/insta stableronaldo] !po !com !sub",
+ "channel": "stableronaldo",
+ "channel_handle": "stableronaldo",
+ "live": false,
+ "start_ts": 1796328193,
+ "duration": 17458,
+ "created": 1796406269.1244628,
+ "link": "https://www.twitch.tv/videos/2948259063",
+ "cam": [
+  0,
+  415,
+  553,
+  310
+ ],
+ "game_cx": 960
+}

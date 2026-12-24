@@ -1,0 +1,174 @@
+{
+ "clip": {
+  "id": "c1",
+  "look": "TTv2nc",
+  "title": "JYNXZI GOT A [ONE IN A KRILLION] ANSWER",
+  "type": "A7",
+  "tighten": false,
+  "parts": [
+   {
+    "from": 1.3,
+    "to": 7.0
+   },
+   {
+    "from": 12.7,
+    "to": 21.0
+   },
+   {
+    "from": 34.9,
+    "to": 41.0
+   }
+  ],
+  "zooms": [],
+  "payoff": 36.2,
+  "why": "quiz run hits the rarest answer screen"
+ },
+ "look": "TTv2",
+ "layout": "stack_cam_top",
+ "duration": 20.1,
+ "timeline": [
+  [
+   1.3,
+   7.0,
+   0.0
+  ],
+  [
+   12.7,
+   21.0,
+   5.7
+  ],
+  [
+   34.9,
+   41.0,
+   14.0
+  ]
+ ],
+ "cam": [
+  2,
+  657,
+  560,
+  384
+ ],
+ "captions": [
+  [
+   0.25,
+   "Name"
+  ],
+  [
+   0.47,
+   "a"
+  ],
+  [
+   0.59,
+   "modern"
+  ],
+  [
+   0.85,
+   "country"
+  ],
+  [
+   1.21,
+   "that"
+  ],
+  [
+   1.39,
+   "Alexander"
+  ],
+  [
+   1.89,
+   "the"
+  ],
+  [
+   2.17,
+   "Great"
+  ],
+  [
+   2.47,
+   "Empire"
+  ],
+  [
+   3.07,
+   "reached."
+  ],
+  [
+   6.32,
+   "Turkey,"
+  ],
+  [
+   7.04,
+   "Chile,"
+  ],
+  [
+   11.08,
+   "Peru,"
+  ],
+  [
+   13.25,
+   "Romania."
+  ],
+  [
+   14.56,
+   "I've"
+  ],
+  [
+   14.78,
+   "gotten"
+  ],
+  [
+   14.98,
+   "three"
+  ],
+  [
+   15.56,
+   "one"
+  ],
+  [
+   16.24,
+   "-in"
+  ],
+  [
+   16.36,
+   "-acryllians"
+  ],
+  [
+   17.04,
+   "in"
+  ],
+  [
+   17.76,
+   "two"
+  ],
+  [
+   18.02,
+   "days."
+  ],
+  [
+   18.94,
+   "This"
+  ],
+  [
+   19.12,
+   "could"
+  ],
+  [
+   19.24,
+   "be"
+  ],
+  [
+   19.34,
+   "my"
+  ],
+  [
+   19.46,
+   "best"
+  ],
+  [
+   19.74,
+   "run"
+  ],
+  [
+   19.94,
+   "ever."
+  ]
+ ]
+}

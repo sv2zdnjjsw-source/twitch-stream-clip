@@ -1,0 +1,20 @@
+{
+ "clips": [
+  {
+   "id": "c1",
+   "look": "TTfullC",
+   "title": "HE JUMPED IN THE POOL WITH A [HOODIE] ON",
+   "type": "A7",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 0.0,
+     "to": 30.0
+    }
+   ],
+   "zooms": [],
+   "payoff": 10,
+   "why": "top 7d clip"
+  }
+ ]
+}

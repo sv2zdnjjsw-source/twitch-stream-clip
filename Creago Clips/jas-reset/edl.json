@@ -1,0 +1,28 @@
+{
+ "clips": [
+  {
+   "id": "c1",
+   "look": "TTv2nc",
+   "title": "JASON LOST ALL HIS [GTA 6] PROGRESS",
+   "type": "A7",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 41.0,
+     "to": 43.5
+    },
+    {
+     "from": 16.0,
+     "to": 27.0
+    },
+    {
+     "from": 36.0,
+     "to": 46.0
+    }
+   ],
+   "zooms": [],
+   "payoff": 10,
+   "why": "proven clip"
+  }
+ ]
+}

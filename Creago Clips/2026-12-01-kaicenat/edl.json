@@ -1,0 +1,55 @@
+{
+ "clips": [
+  {
+   "id": "k1",
+   "title": "AN AI GUESSED WHERE KAI WAS IN HIS [HOUSE]",
+   "type": "A7",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 3552.4,
+     "to": 3565.0
+    },
+    {
+     "from": 3586.9,
+     "to": 3589.7
+    },
+    {
+     "from": 3595.4,
+     "to": 3598.1
+    },
+    {
+     "from": 3603.3,
+     "to": 3621.5
+    }
+   ],
+   "zooms": [],
+   "payoff": 3561.7,
+   "why": "AI video call guesses he's in the basement, Kai loses it, calls it locationist"
+  },
+  {
+   "id": "i05",
+   "look": "TTfull",
+   "title": "KAI GOT [STUCK] IN HIS $20,000 IRON MAN SUIT",
+   "type": "A7",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 12045.3,
+     "to": 12048.6
+    },
+    {
+     "from": 11998.6,
+     "to": 12016.0
+    },
+    {
+     "from": 12038.0,
+     "to": 12049.0
+    }
+   ],
+   "zooms": [],
+   "payoff": 12045,
+   "why": "stuck in the suit"
+  }
+ ]
+}

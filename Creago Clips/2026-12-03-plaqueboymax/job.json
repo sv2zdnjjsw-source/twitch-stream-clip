@@ -1,0 +1,22 @@
+{
+ "platform": "twitch",
+ "url": "https://www.twitch.tv/videos/2934476444",
+ "vod_id": "2934476444",
+ "fetched_at": 1796319838.0238805,
+ "kind": "vod",
+ "id": "2934476444",
+ "title": "PLAYING GTA 6 FOR THE FIRST TIME! NINE VICIOUS ALBUM REACTION! GIVING AWAY FREE TRAVIS SCOTT SHOES!",
+ "channel": "PlaqueBoyMax",
+ "channel_handle": "plaqueboymax",
+ "live": false,
+ "start_ts": 1795139818,
+ "duration": 13348,
+ "created": 1796319846.233677,
+ "link": "https://www.twitch.tv/videos/2934476444",
+ "cam": [
+  1378,
+  0,
+  542,
+  300
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "clips": [
+  {
+   "id": "c1",
+   "look": "TTfullC",
+   "title": "LACY HOSTED MARLON'S [FAKE FUNERAL]",
+   "type": "A7",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 0.5,
+     "to": 13.3
+    },
+    {
+     "from": 19.0,
+     "to": 26.8
+    },
+    {
+     "from": 33.0,
+     "to": 45.0
+    }
+   ],
+   "zooms": [],
+   "payoff": 34,
+   "why": "top 7d clip"
+  }
+ ]
+}

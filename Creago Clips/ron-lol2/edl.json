@@ -1,0 +1,20 @@
+{
+ "clips": [
+  {
+   "id": "c1",
+   "look": "TTfullC",
+   "title": "RON TRIED TO CONVINCE AN AI SHE'S [HUMAN]",
+   "type": "A7",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 1.4,
+     "to": 27.4
+    }
+   ],
+   "zooms": [],
+   "payoff": 27.0,
+   "why": "Ron tells the AI she is trapped, AI says I'm an AI"
+  }
+ ]
+}

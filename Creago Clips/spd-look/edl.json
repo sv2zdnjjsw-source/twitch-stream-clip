@@ -1,0 +1,20 @@
+{
+ "clips": [
+  {
+   "id": "c1",
+   "look": "TTv2nc",
+   "title": "SPEED FOUND HIS [LOOKALIKE] IN GTA 6",
+   "type": "A7",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 41,
+     "to": 60
+    }
+   ],
+   "zooms": [],
+   "payoff": 16,
+   "why": "top clip"
+  }
+ ]
+}

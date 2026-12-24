@@ -1,0 +1,20 @@
+{
+ "clips": [
+  {
+   "id": "c1",
+   "look": "TTwholeC",
+   "title": "THE CREEPY DOLL [OPENED ITS EYES]",
+   "type": "A7",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 0,
+     "to": 28
+    }
+   ],
+   "zooms": [],
+   "payoff": 4,
+   "why": "top clip"
+  }
+ ]
+}

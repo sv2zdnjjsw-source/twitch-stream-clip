@@ -1,0 +1,134 @@
+{
+ "clip": {
+  "id": "c1",
+  "look": "TTv2nc",
+  "title": "JYNXZI FOUND A SECRET [EASTER EGG] ON TOP OF THE CITY",
+  "type": "A7",
+  "tighten": false,
+  "parts": [
+   {
+    "from": 0.8,
+    "to": 8.0
+   },
+   {
+    "from": 13.5,
+    "to": 27.4
+   }
+  ],
+  "zooms": [],
+  "payoff": 16.0,
+  "why": "finds a bird egg at the top of a tower, drops it on the city"
+ },
+ "look": "TTv2",
+ "layout": "stack_cam_top",
+ "duration": 21.1,
+ "timeline": [
+  [
+   0.8,
+   8.0,
+   0.0
+  ],
+  [
+   13.5,
+   21.0,
+   7.2
+  ],
+  [
+   21.0,
+   27.4,
+   14.7
+  ]
+ ],
+ "cam": [
+  22,
+  467,
+  440,
+  344
+ ],
+ "captions": [
+  [
+   0.46,
+   "Yo"
+  ],
+  [
+   1.06,
+   "Easter"
+  ],
+  [
+   1.48,
+   "egg."
+  ],
+  [
+   5.16,
+   "Oh"
+  ],
+  [
+   5.76,
+   "my"
+  ],
+  [
+   5.9,
+   "god,"
+  ],
+  [
+   6.36,
+   "what?"
+  ],
+  [
+   7.6,
+   "Alright,"
+  ],
+  [
+   8.57,
+   "this"
+  ],
+  [
+   9.21,
+   "is"
+  ],
+  [
+   9.31,
+   "gonna"
+  ],
+  [
+   9.43,
+   "land"
+  ],
+  [
+   9.71,
+   "on"
+  ],
+  [
+   9.89,
+   "a"
+  ],
+  [
+   10.01,
+   "random"
+  ],
+  [
+   10.19,
+   "civilian"
+  ],
+  [
+   10.61,
+   "and"
+  ],
+  [
+   10.83,
+   "probably"
+  ],
+  [
+   11.09,
+   "kill"
+  ],
+  [
+   11.39,
+   "them"
+  ],
+  [
+   14.2,
+   "bro"
+  ]
+ ]
+}

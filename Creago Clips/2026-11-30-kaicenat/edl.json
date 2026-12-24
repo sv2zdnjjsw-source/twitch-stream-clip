@@ -1,0 +1,117 @@
+{
+ "clips": [
+  {
+   "id": "k01",
+   "title": "He thought he [won]… then this",
+   "type": "B2",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 13177.6,
+     "to": 13180.0
+    },
+    {
+     "from": 13152.4,
+     "to": 13188.0
+    }
+   ],
+   "cold_open": true,
+   "zooms": [],
+   "payoff": 13178.0,
+   "why": "'we secured the win' then caught and GG'd in Kai vs Speed"
+  },
+  {
+   "id": "k02",
+   "title": "Kai vs Speed got [heated]",
+   "type": "A1",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 16369.6,
+     "to": 16372.8
+    },
+    {
+     "from": 16352.8,
+     "to": 16373.0
+    }
+   ],
+   "cold_open": true,
+   "zooms": [],
+   "payoff": 16362.0,
+   "why": "rules argument mid race"
+  },
+  {
+   "id": "k03",
+   "title": "He was up $300K… then [fumbled] it",
+   "type": "A1",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 17305.6,
+     "to": 17310.0
+    },
+    {
+     "from": 16721.0,
+     "to": 16729.0
+    },
+    {
+     "from": 17099.2,
+     "to": 17101.4
+    },
+    {
+     "from": 17117.8,
+     "to": 17121.0
+    },
+    {
+     "from": 17314.2,
+     "to": 17320.2
+    },
+    {
+     "from": 17331.0,
+     "to": 17334.0
+    }
+   ],
+   "cold_open": true,
+   "zooms": [],
+   "payoff": 17315.0,
+   "why": "Kai leads by 300K, loses the race to Speed, 'how did I fumble that'"
+  },
+  {
+   "id": "t03",
+   "title": "Kai vs Speed: first to [$1M] in GTA 6",
+   "type": "A1",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 17305.6,
+     "to": 17310.0
+    },
+    {
+     "from": 16721.0,
+     "to": 16729.0
+    },
+    {
+     "from": 17099.2,
+     "to": 17101.4
+    },
+    {
+     "from": 17117.8,
+     "to": 17121.0
+    },
+    {
+     "from": 17314.2,
+     "to": 17323.5
+    },
+    {
+     "from": 17330.0,
+     "to": 17338.0
+    }
+   ],
+   "cold_open": true,
+   "zooms": [],
+   "payoff": 17315.0,
+   "why": "Kai leads by 300K, loses the race to Speed, 'how did I fumble that'",
+   "look": "TTctx"
+  }
+ ]
+}

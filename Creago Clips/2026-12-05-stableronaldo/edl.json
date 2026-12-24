@@ -1,0 +1,27 @@
+{
+ "clips": [
+  {
+   "id": "v1",
+   "title": "RON MADE JOE BART WALK A [STRAIGHT LINE] IN VEGAS",
+   "type": "A7",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 32132.2,
+     "to": 32150.4
+    },
+    {
+     "from": 32154.5,
+     "to": 32158.6
+    },
+    {
+     "from": 32196.2,
+     "to": 32207.9
+    }
+   ],
+   "zooms": [],
+   "payoff": 32145,
+   "why": "drunk straight-line walk test, finger test, can't say ABCs, go to bed junior"
+  }
+ ]
+}

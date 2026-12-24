@@ -1,0 +1,22 @@
+{
+ "platform": "twitch",
+ "url": "https://www.twitch.tv/videos/2936683310",
+ "vod_id": "2936683310",
+ "fetched_at": 1796073765.32455,
+ "kind": "vod",
+ "id": "2936683310",
+ "title": "🗺️EXPLORING GTA 6🗺️",
+ "channel": "KaiCenat",
+ "channel_handle": "kaicenat",
+ "live": false,
+ "start_ts": 1795302177,
+ "duration": 24289,
+ "created": 1796073767.755642,
+ "link": "https://www.twitch.tv/videos/2936683310",
+ "cam": [
+  0,
+  358,
+  423,
+  237
+ ]
+}

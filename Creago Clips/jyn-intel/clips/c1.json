@@ -1,0 +1,128 @@
+{
+ "clip": {
+  "id": "c1",
+  "look": "TTv2nc",
+  "title": "JYNXZI HAD HIS [WORST RUN EVER]",
+  "type": "A7",
+  "tighten": false,
+  "parts": [
+   {
+    "from": 0.0,
+    "to": 31.5
+   }
+  ],
+  "zooms": [],
+  "payoff": 26,
+  "why": "top 7d clip"
+ },
+ "look": "TTv2",
+ "layout": "stack_cam_top",
+ "duration": 29.91,
+ "timeline": [
+  [
+   0.0,
+   29.91,
+   0.0
+  ]
+ ],
+ "cam": [
+  2,
+  657,
+  560,
+  424
+ ],
+ "captions": [
+  [
+   0.0,
+   "This"
+  ],
+  [
+   0.32,
+   "is"
+  ],
+  [
+   0.42,
+   "my"
+  ],
+  [
+   0.52,
+   "worst"
+  ],
+  [
+   0.82,
+   "run"
+  ],
+  [
+   1.0,
+   "ever."
+  ],
+  [
+   1.92,
+   "They"
+  ],
+  [
+   2.3,
+   "made"
+  ],
+  [
+   2.46,
+   "language"
+  ],
+  [
+   2.82,
+   "with"
+  ],
+  [
+   3.1,
+   "more"
+  ],
+  [
+   3.44,
+   "than"
+  ],
+  [
+   3.66,
+   "10"
+  ],
+  [
+   3.96,
+   "million"
+  ],
+  [
+   4.22,
+   "speakers."
+  ],
+  [
+   5.72,
+   "What"
+  ],
+  [
+   5.96,
+   "about"
+  ],
+  [
+   6.17,
+   "Ghana?"
+  ],
+  [
+   8.7,
+   "Uruguay?"
+  ],
+  [
+   12.3,
+   "Romania?"
+  ],
+  [
+   16.86,
+   "Estonia?"
+  ],
+  [
+   21.47,
+   "Bulgaria?"
+  ],
+  [
+   24.29,
+   "Latvia?"
+  ]
+ ]
+}

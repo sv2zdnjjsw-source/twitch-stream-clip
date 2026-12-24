@@ -1,0 +1,203 @@
+{
+ "clips": [
+  {
+   "id": "c01",
+   "title": "Nobody picked him in high school… then [this] happened",
+   "type": "D3",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 1386.0,
+     "to": 1414.6
+    },
+    {
+     "from": 5777.4,
+     "to": 5794.2,
+     "fit": true
+    },
+    {
+     "from": 6097.0,
+     "to": 6113.2
+    }
+   ],
+   "zooms": [],
+   "payoff": 6100.0,
+   "why": "He says nobody ever picked him, then he's left alone in the draft call and goes last pick"
+  },
+  {
+   "id": "c02",
+   "title": "His tournament team is a [disaster]",
+   "type": "A1",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 7885.6,
+     "to": 7888.2
+    },
+    {
+     "from": 7868.9,
+     "to": 7873.0,
+     "fit": true
+    },
+    {
+     "from": 7873.0,
+     "to": 7888.6
+    },
+    {
+     "from": 7909.5,
+     "to": 7917.6
+    }
+   ],
+   "cold_open": true,
+   "zooms": [],
+   "payoff": 7886.0,
+   "why": "Every teammate is broken in a different way and he snaps"
+  },
+  {
+   "id": "c03",
+   "title": "He snapped at his [silent] teammate",
+   "type": "A1",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 9214.8,
+     "to": 9217.0
+    },
+    {
+     "from": 9185.8,
+     "to": 9218.0
+    }
+   ],
+   "cold_open": true,
+   "zooms": [],
+   "payoff": 9215.0,
+   "why": "Round goes wrong, he unloads on his quiet IGL mid-tournament"
+  },
+  {
+   "id": "c04",
+   "title": "He's 0 and 10… and [eating chips] on mic",
+   "type": "A7",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 9690.3,
+     "to": 9723.6
+    }
+   ],
+   "zooms": [],
+   "payoff": 9707.0,
+   "why": "Roasts his 0-10 teammate for crunching chips on the mic mid-tournament"
+  },
+  {
+   "id": "c05",
+   "title": "Picked last… then knocked the [host] out of his own tournament",
+   "type": "B3",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 13236.8,
+     "to": 13241.2
+    },
+    {
+     "from": 13189.0,
+     "to": 13212.0
+    },
+    {
+     "from": 13230.0,
+     "to": 13242.0
+    }
+   ],
+   "cold_open": true,
+   "zooms": [],
+   "payoff": 13200.0,
+   "why": "The last-pick team eliminates Jason from his own tournament and trash talks him"
+  },
+  {
+   "id": "c06",
+   "title": "He said he'd win the tournament… [then this] happened",
+   "type": "D1",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 2043.2,
+     "to": 2053.7
+    },
+    {
+     "from": 15606.3,
+     "to": 15622.2
+    },
+    {
+     "from": 15743.6,
+     "to": 15748.4
+    }
+   ],
+   "zooms": [],
+   "payoff": 15745.0,
+   "why": "Confident prediction, then eliminated"
+  },
+  {
+   "id": "c07",
+   "title": "His gaming chair [gave up] on stream",
+   "type": "B2",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 16275.1,
+     "to": 16279.2
+    },
+    {
+     "from": 16259.0,
+     "to": 16283.2
+    }
+   ],
+   "cold_open": true,
+   "zooms": [],
+   "payoff": 16278.0,
+   "why": "Chair breaks under him live, he can't get up",
+   "look": "CamBig"
+  },
+  {
+   "id": "v06",
+   "title": "He said this… [then]",
+   "type": "D1",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 2048.5,
+     "to": 2053.7
+    },
+    {
+     "from": 15614.2,
+     "to": 15615.4
+    },
+    {
+     "from": 15743.6,
+     "to": 15748.4
+    }
+   ],
+   "zooms": [],
+   "payoff": 15744.0,
+   "why": "prediction -> defeat in 12 s"
+  },
+  {
+   "id": "v05",
+   "title": "Picked [LAST]… then beat the host",
+   "type": "B3",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 13230.0,
+     "to": 13232.2
+    },
+    {
+     "from": 13195.0,
+     "to": 13212.0
+    }
+   ],
+   "cold_open": true,
+   "zooms": [],
+   "payoff": 13200.0,
+   "why": "comeback win, 20 s"
+  }
+ ]
+}

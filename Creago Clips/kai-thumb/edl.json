@@ -1,0 +1,28 @@
+{
+ "clips": [
+  {
+   "id": "c1",
+   "look": "TTwholeC",
+   "title": "KAI GOT A REAL [SPIDER-MAN] GADGET",
+   "type": "A7",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 17.4,
+     "to": 19.6
+    },
+    {
+     "from": 7.5,
+     "to": 20.0
+    },
+    {
+     "from": 21.8,
+     "to": 25.6
+    }
+   ],
+   "zooms": [],
+   "payoff": 10,
+   "why": "proven clip"
+  }
+ ]
+}

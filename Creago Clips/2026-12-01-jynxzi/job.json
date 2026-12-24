@@ -1,0 +1,22 @@
+{
+ "platform": "twitch",
+ "url": "https://www.twitch.tv/videos/2945503974",
+ "vod_id": "2945503974",
+ "fetched_at": 1796147743.710927,
+ "kind": "vod",
+ "id": "2945503974",
+ "title": "[691/730] 🏆 NEW WHEEL OF SIEGE -> TOP 100 LEGENDS FINAL PUSH 🏆",
+ "channel": "Jynxzi",
+ "channel_handle": "jynxzi",
+ "live": false,
+ "start_ts": 1796068022,
+ "duration": 19452,
+ "created": 1796147746.019953,
+ "link": "https://www.twitch.tv/videos/2945503974",
+ "cam": [
+  1385,
+  680,
+  535,
+  400
+ ]
+}

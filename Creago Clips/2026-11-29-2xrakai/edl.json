@@ -1,0 +1,65 @@
+{
+ "clips": [
+  {
+   "id": "c01",
+   "title": "New house, new [dance] 🔥",
+   "type": "A2",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 2062.0,
+     "to": 2094.0
+    }
+   ],
+   "zooms": [
+    2075.0
+   ],
+   "payoff": 2075.0,
+   "why": "The whole crew breaks out dancing in the empty new house"
+  },
+  {
+   "id": "c02",
+   "title": "They found THIS in their new [attic] 😳",
+   "type": "A4",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 2696.5,
+     "to": 2699.0
+    },
+    {
+     "from": 2676.0,
+     "to": 2695.3
+    },
+    {
+     "from": 2696.4,
+     "to": 2727.0
+    }
+   ],
+   "zooms": [
+    2712.0
+   ],
+   "payoff": 2712.0,
+   "why": "New house attic full of insulation and a rat, everyone bolts",
+   "cold_open": true
+  },
+  {
+   "id": "c05",
+   "title": "She REALLY wanted that $1,000 😭",
+   "type": "E3",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 9199.0,
+     "to": 9234.0
+    }
+   ],
+   "zooms": [
+    9211.0,
+    9216.0
+   ],
+   "payoff": 9211.0,
+   "why": "A guest dives to the floor for the last chair, the room loses it"
+  }
+ ]
+}

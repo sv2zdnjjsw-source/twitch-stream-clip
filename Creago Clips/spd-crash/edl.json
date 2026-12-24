@@ -1,0 +1,24 @@
+{
+ "clips": [
+  {
+   "id": "c1",
+   "look": "TTv2nc",
+   "title": "SPEED CAN'T DRIVE IN [GTA 6]",
+   "type": "A7",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 12.3,
+     "to": 14.3
+    },
+    {
+     "from": 7.5,
+     "to": 18.0
+    }
+   ],
+   "zooms": [],
+   "payoff": 10,
+   "why": "proven clip"
+  }
+ ]
+}

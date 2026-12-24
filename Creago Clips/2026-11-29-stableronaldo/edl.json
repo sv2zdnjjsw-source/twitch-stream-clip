@@ -1,0 +1,23 @@
+{
+ "clips": [
+  {
+   "id": "m1",
+   "title": "HE THREW RON'S [MONITOR] FOR CALLING HIM A DORK",
+   "type": "A7",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 14629.0,
+     "to": 14633.3
+    },
+    {
+     "from": 14651.2,
+     "to": 14678.6
+    }
+   ],
+   "zooms": [],
+   "payoff": 14669.5,
+   "why": "Friend grabs monitor and threatens to throw it, whole room panics"
+  }
+ ]
+}

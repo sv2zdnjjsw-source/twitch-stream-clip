@@ -1,0 +1,104 @@
+{
+ "clips": [
+  {
+   "id": "d1",
+   "title": "CaseOh found [something] in his room",
+   "type": "A2",
+   "look": "TTctx",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 11823.8,
+     "to": 11853.5
+    }
+   ],
+   "zooms": [],
+   "payoff": 11850.5,
+   "why": "talks to a ghost like it's a coat rack"
+  },
+  {
+   "id": "d2",
+   "title": "The ghost [vanished] in front of CaseOh",
+   "type": "A2",
+   "look": "TTctx",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 12594.2,
+     "to": 12626.0
+    }
+   ],
+   "zooms": [],
+   "payoff": 12608.0,
+   "why": "it's gone x7, spider logic"
+  },
+  {
+   "id": "d3",
+   "title": "A ghost [locked] CaseOh in the room",
+   "type": "A2",
+   "look": "TTv2",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 12765.3,
+     "to": 12799.9
+    }
+   ],
+   "zooms": [],
+   "payoff": 12776.0,
+   "why": "compliments ghost's dance, gets locked in"
+  },
+  {
+   "id": "d4",
+   "title": "CaseOh tried to [negotiate] with demons",
+   "type": "A7",
+   "look": "TTctx",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 12842.6,
+     "to": 12871.3
+    }
+   ],
+   "zooms": [],
+   "payoff": 12864.3,
+   "why": "y'all can't use it y'all dead"
+  },
+  {
+   "id": "d5",
+   "title": "The ghost asked CaseOh if he's [afraid]",
+   "type": "A7",
+   "look": "TTv2",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 12957.0,
+     "to": 12985.7
+    }
+   ],
+   "zooms": [],
+   "payoff": 12972.7,
+   "why": "brutally honest polite answer to a ghost"
+  },
+  {
+   "id": "d6",
+   "title": "CaseOh asked the tiger about the [bodies]",
+   "type": "A7",
+   "look": "TTv2",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 13193.0,
+     "to": 13200.6
+    },
+    {
+     "from": 13228.4,
+     "to": 13253.4
+    }
+   ],
+   "zooms": [],
+   "payoff": 13251.0,
+   "why": "interviews a killer tiger, I feel that"
+  }
+ ]
+}

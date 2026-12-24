@@ -1,0 +1,7 @@
+{"clips":[
+ {"id":"sp1","title":"Speed just launched his own [shoe] brand","type":"A5","tighten":false,"look":"TTfull",
+  "parts":[{"from":337.1,"to":352.0},{"from":392.3,"to":397.0},{"from":456.4,"to":469.5}],"zooms":[],"payoff":349.0,"why":"emotional brand reveal"},
+ {"id":"sp2","title":"His mom couldn't [afford] his shoes growing up","type":"A5","tighten":false,"look":"TTfull",
+  "parts":[{"from":506.8,"to":529.6},{"from":531.0,"to":534.8},{"from":552.4,"to":559.8}],"zooms":[],"payoff":531.5,"why":"why he made a $60 shoe"},
+ {"id":"sp3","title":"Speed needed a shoe that can do [anything]","type":"A7","tighten":false,"look":"TTfull",
+  "parts":[{"from":594.1,"to":612.6}],"zooms":[],"payoff":605.0,"why":"backflips, horses in the store"}]}

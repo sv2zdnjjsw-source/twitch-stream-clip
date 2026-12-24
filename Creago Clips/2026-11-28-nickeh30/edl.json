@@ -1,0 +1,142 @@
+{
+ "clips": [
+  {
+   "id": "c01",
+   "title": "GTA 6 lets you [derail] a train 🤯",
+   "type": "C1",
+   "parts": [
+    {
+     "from": 18223.0,
+     "to": 18270.0
+    }
+   ],
+   "zooms": [
+    18258.0,
+    18264.0
+   ],
+   "payoff": 18258.0,
+   "why": "Nobody knew a bulldozer could take out a moving train in GTA 6",
+   "tighten": false
+  },
+  {
+   "id": "c02",
+   "title": "You can ROB trains in GTA 6 💰",
+   "type": "C1",
+   "parts": [
+    {
+     "from": 18265.0,
+     "to": 18316.0
+    }
+   ],
+   "zooms": [
+    18290.0
+   ],
+   "payoff": 18290.0,
+   "why": "Red Dead style train looting in GTA 6, with a grenade launcher reward",
+   "tighten": false
+  },
+  {
+   "id": "c03",
+   "title": "Bro sent it off a mountain at night 😱",
+   "type": "A4",
+   "parts": [
+    {
+     "from": 20253.0,
+     "to": 20298.0
+    }
+   ],
+   "zooms": [
+    20272.0,
+    20286.0
+   ],
+   "payoff": 20286.0,
+   "why": "Blind full-speed descent in the dark with a big reaction",
+   "tighten": false
+  },
+  {
+   "id": "c04",
+   "title": "Bro stole an SF90… it didn't last 💀",
+   "type": "B2",
+   "parts": [
+    {
+     "from": 17340.0,
+     "to": 17394.0
+    }
+   ],
+   "zooms": [
+    17358.0
+   ],
+   "payoff": 17358.0,
+   "why": "Steals a supercar, it has a tracker and gets wrecked right away",
+   "tighten": false
+  },
+  {
+   "id": "c05",
+   "title": "Full send off the [highest] point 😳",
+   "type": "B2",
+   "parts": [
+    {
+     "from": 22054.0,
+     "to": 22090.0
+    }
+   ],
+   "zooms": [
+    22068.0
+   ],
+   "payoff": 22068.0,
+   "why": "Full-speed jump off the top of the map, the car just keeps tumbling",
+   "tighten": false
+  },
+  {
+   "id": "c06",
+   "title": "Bro's four-wheeler fell [apart] 💀",
+   "type": "B2",
+   "parts": [
+    {
+     "from": 23704.0,
+     "to": 23772.0
+    }
+   ],
+   "zooms": [
+    23755.0
+   ],
+   "payoff": 23755.0,
+   "why": "The wheel snaps off, he's trapped inside and blows up",
+   "tighten": false
+  },
+  {
+   "id": "c07",
+   "title": "Don't tell anyone what just happened 💀",
+   "type": "B5",
+   "parts": [
+    {
+     "from": 23030.0,
+     "to": 23098.0
+    }
+   ],
+   "zooms": [
+    23056.0
+   ],
+   "payoff": 23056.0,
+   "why": "Bear encounter goes wrong, the NPC survives the C4 and runs",
+   "tighten": false
+  },
+  {
+   "id": "c08",
+   "title": "Bro forgot how [parachutes] work 😭",
+   "type": "B2",
+   "parts": [
+    {
+     "from": 24374.0,
+     "to": 24410.0
+    }
+   ],
+   "zooms": [
+    24400.0
+   ],
+   "payoff": 24402.0,
+   "why": "Jumps off a shipwreck, no parachute, WASTED",
+   "tighten": false
+  }
+ ]
+}

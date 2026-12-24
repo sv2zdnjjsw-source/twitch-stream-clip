@@ -1,0 +1,24 @@
+{
+ "clips": [
+  {
+   "id": "c1",
+   "look": "TTfullC",
+   "title": "ROBERT DOWNEY JR [ENDED] KAI'S STREAM",
+   "type": "A7",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 25.0,
+     "to": 28.4
+    },
+    {
+     "from": 9.0,
+     "to": 30.0
+    }
+   ],
+   "zooms": [],
+   "payoff": 23,
+   "why": "139k-view clip"
+  }
+ ]
+}

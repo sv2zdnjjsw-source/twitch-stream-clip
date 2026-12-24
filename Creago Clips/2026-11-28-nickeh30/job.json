@@ -1,0 +1,25 @@
+{
+ "platform": "twitch",
+ "url": "https://www.twitch.tv/videos/2943284130",
+ "login": "nickeh30",
+ "fetched_at": 1795900726.8379738,
+ "title": "FAMILY FRIENDLY GTA 6! (Day 11)",
+ "channel": "NickEh30",
+ "channel_handle": "nickeh30",
+ "live": true,
+ "start_ts": 1795876300,
+ "kind": "vod",
+ "vod_id": "2943284130",
+ "live_url": "https://www.twitch.tv/nickeh30",
+ "duration": 24429.79540014267,
+ "created": 1795899165.473352,
+ "link": "https://www.twitch.tv/nickeh30",
+ "chat_recording": false,
+ "chat_pid": 269,
+ "cam": [
+  0,
+  180,
+  440,
+  475
+ ]
+}

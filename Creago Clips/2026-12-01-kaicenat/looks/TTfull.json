@@ -1,0 +1,32 @@
+{
+ "name": "TTfull",
+ "label": "TikTok style: cam top, game below, condensed captions, reaction tags",
+ "note": "What most clipping campaign briefs ask for (facecam above the gameplay).",
+ "layout": "full",
+ "split": 680,
+ "heading": {
+  "style": "outline",
+  "y": 1640,
+  "hide_after": 0,
+  "size": 62,
+  "max_lines": 2,
+  "font": "Anton-Regular.ttf",
+  "uppercase": true,
+  "text_color": "#FFFFFF",
+  "accent_color": "#C8FF2E"
+ },
+ "captions": {
+  "on": true,
+  "y": "seam",
+  "size": 118,
+  "words": 2,
+  "uppercase": true,
+  "font": "Anton",
+  "color": "#FFFFFF",
+  "live_color": "#FFFFFF",
+  "accent_color": "#C8FF2E",
+  "outline": 8
+ },
+ "zoom": 0,
+ "shake": false
+}

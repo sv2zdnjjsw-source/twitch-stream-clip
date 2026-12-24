@@ -1,0 +1,25 @@
+{
+ "platform": "twitch",
+ "url": "https://www.twitch.tv/videos/2944698037",
+ "login": "stableronaldo",
+ "fetched_at": 1796012190.9992907,
+ "title": "🟥COACHING TEAM TARIK IN FINALS🟥WORST GAMER 🟥LOST JASON TOURNEY🟥WHAT WE ON🟥GAMES🟥 NICE 🟥[twitter/insta stableronaldo] !po !com !sub",
+ "channel": "stableronaldo",
+ "channel_handle": "stableronaldo",
+ "live": true,
+ "start_ts": 1795987419,
+ "kind": "vod",
+ "vod_id": "2944698037",
+ "live_url": "https://www.twitch.tv/stableronaldo",
+ "duration": 25410,
+ "created": 1795990332.6218095,
+ "link": "https://www.twitch.tv/stableronaldo",
+ "chat_recording": true,
+ "chat_pid": 167,
+ "cam": [
+  0,
+  415,
+  555,
+  310
+ ]
+}

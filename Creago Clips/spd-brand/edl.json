@@ -1,0 +1,20 @@
+{
+ "clips": [
+  {
+   "id": "c1",
+   "look": "TTfullC",
+   "title": "SPEED REVEALED HIS [OWN SPORTSWEAR BRAND]",
+   "type": "A7",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 13.5,
+     "to": 58.5
+    }
+   ],
+   "zooms": [],
+   "payoff": 24,
+   "why": "top 7d clip"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{"clips":[
+ {"id":"jx1","title":"Jynxzi's teammates lost a [4v2]","type":"A1","tighten":false,
+  "parts":[{"from":41859.6,"to":41862.2},{"from":41850.6,"to":41868.2},{"from":41897.1,"to":41906.0}],"cold_open":true,"zooms":[],"payoff":41860.0,"why":"rage at teammates"},
+ {"id":"jx2","title":"A random teammate [roasted] Jynxzi","type":"A7","tighten":false,
+  "parts":[{"from":32488.2,"to":32499.2},{"from":32501.7,"to":32519.0},{"from":32525.2,"to":32532.6}],"zooms":[],"payoff":32508.0,"why":"teammate says he doesn't belong in emerald"},
+ {"id":"jx3","title":"Jynxzi hit a [quad] on the new season","type":"B3","tighten":false,
+  "parts":[{"from":42272.4,"to":42290.5}],"zooms":[],"payoff":42282.5,"why":"quad kill hype"}]}

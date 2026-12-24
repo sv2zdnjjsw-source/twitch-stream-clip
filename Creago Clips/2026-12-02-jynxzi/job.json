@@ -1,0 +1,22 @@
+{
+ "platform": "twitch",
+ "url": "https://www.twitch.tv/videos/2946214158",
+ "vod_id": "2946214158",
+ "fetched_at": 1796233487.5491412,
+ "kind": "vod",
+ "id": "2946214158",
+ "title": "[692/730] 🟡 NEW SEASON OF RAINBOW SIX SIEGE 🟡 NEW RANKED DUO MODE w/ STOMPN 🟡 BING CHILLIN 🟡 OPENING 200 ALPHA PACKS TOMORROW 🟡",
+ "channel": "Jynxzi",
+ "channel_handle": "jynxzi",
+ "live": false,
+ "start_ts": 1796139416,
+ "duration": 46362,
+ "created": 1796233489.6524804,
+ "link": "https://www.twitch.tv/videos/2946214158",
+ "cam": [
+  0,
+  655,
+  566,
+  425
+ ]
+}

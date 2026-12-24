@@ -1,0 +1,20 @@
+{
+ "platform": "file",
+ "kind": "file",
+ "url": "/home/user/src1216/fan-bank.mp4",
+ "fetched_at": 1797425289.0286207,
+ "title": "fan-bank",
+ "channel": "",
+ "live": false,
+ "start_ts": null,
+ "duration": 29.98,
+ "created": 1797425302.8768554,
+ "link": "/home/user/src1216/fan-bank.mp4",
+ "game_cx": 800,
+ "cam": [
+  0,
+  350,
+  540,
+  310
+ ]
+}

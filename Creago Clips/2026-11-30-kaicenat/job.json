@@ -1,0 +1,22 @@
+{
+ "platform": "twitch",
+ "url": "https://www.twitch.tv/videos/2939504732",
+ "vod_id": "2939504732",
+ "fetched_at": 1796050062.7249956,
+ "kind": "vod",
+ "id": "2939504732",
+ "title": "KAI VS SPEED: FIRST TO MAKE A MILLION DOLLARS IN GTA 6",
+ "channel": "KaiCenat",
+ "channel_handle": "kaicenat",
+ "live": false,
+ "start_ts": 1795541785,
+ "duration": 17889,
+ "created": 1796050065.2901878,
+ "link": "https://www.twitch.tv/videos/2939504732",
+ "cam": [
+  0,
+  335,
+  240,
+  235
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "platform": "twitch",
+ "url": "https://www.twitch.tv/videos/2934967396",
+ "vod_id": "2934967396",
+ "fetched_at": 1796073755.3989022,
+ "kind": "vod",
+ "id": "2934967396",
+ "title": "🔴 GTA 6 FINALE LAST MISSION 90% RIGHT NOW GET IN HERE 🔴 EARLY ACCESS GAMEPLAY 🔴 63M ON YOUTUBE 🔴",
+ "channel": "IShowSpeed",
+ "channel_handle": "ishowspeed",
+ "live": false,
+ "start_ts": 1795186347,
+ "duration": 14650,
+ "created": 1796073765.0521417,
+ "link": "https://www.twitch.tv/videos/2934967396",
+ "cam": [
+  0,
+  462,
+  388,
+  240
+ ]
+}

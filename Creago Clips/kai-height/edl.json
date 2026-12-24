@@ -1,0 +1,20 @@
+{
+ "clips": [
+  {
+   "id": "c1",
+   "look": "TTfullC",
+   "title": "KAI'S MARVEL ID SAYS [5'4]",
+   "type": "A7",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 0,
+     "to": 40
+    }
+   ],
+   "zooms": [],
+   "payoff": 33,
+   "why": "top 7d clip"
+  }
+ ]
+}

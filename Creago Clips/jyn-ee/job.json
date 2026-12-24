@@ -1,0 +1,20 @@
+{
+ "platform": "file",
+ "kind": "file",
+ "url": "/tmp/claude-0/-home-user/92aa3c27-2974-5db1-a373-52ccfa7151ad/scratchpad/dl/jyn-ee.mp4",
+ "fetched_at": 1796733983.9780886,
+ "title": "jyn-ee",
+ "channel": "",
+ "live": false,
+ "start_ts": null,
+ "duration": 4.26,
+ "created": 1796734006.2872999,
+ "link": "/tmp/claude-0/-home-user/92aa3c27-2974-5db1-a373-52ccfa7151ad/scratchpad/dl/jyn-ee.mp4",
+ "cam": [
+  20,
+  465,
+  445,
+  350
+ ],
+ "game_cx": 960
+}

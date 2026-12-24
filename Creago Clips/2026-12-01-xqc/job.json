@@ -1,0 +1,22 @@
+{
+ "platform": "twitch",
+ "url": "https://www.twitch.tv/videos/2943687503",
+ "vod_id": "2943687503",
+ "fetched_at": 1796147060.912073,
+ "kind": "vod",
+ "id": "2943687503",
+ "title": "🤖LIVE🤖CLICK🤖HERE🤖BACK IN VICE CITY🤖COOL🤖DRAMA🤖NEWS🤖VIDEOS🤖REACTS🤖GAMES🤖STUFF🤖LOCK IT IN🤖CUZZO🤖",
+ "channel": "xQc",
+ "channel_handle": "xqc",
+ "live": false,
+ "start_ts": 1795902846,
+ "duration": 35442,
+ "created": 1796147063.5731926,
+ "link": "https://www.twitch.tv/videos/2943687503",
+ "cam": [
+  0,
+  0,
+  457,
+  358
+ ]
+}

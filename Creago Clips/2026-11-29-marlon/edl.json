@@ -1,0 +1,80 @@
+{
+ "clips": [
+  {
+   "id": "c01",
+   "title": "He finally beat GTA 6…",
+   "type": "D1",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 81172.0,
+     "to": 81292.0
+    }
+   ],
+   "zooms": [
+    81218.0,
+    81282.0
+   ],
+   "payoff": 81282.0,
+   "why": "23 hours in, he reaches the ending and it hits him"
+  },
+  {
+   "id": "c02",
+   "title": "Bro was [$8] short",
+   "type": "A1",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 74950.0,
+     "to": 75005.0
+    }
+   ],
+   "zooms": [],
+   "payoff": 74985.0,
+   "why": "Robs a diner for cash and comes up exactly $8 short",
+   "look": "Acalm"
+  },
+  {
+   "id": "c03",
+   "title": "He tried to act casual at the police station",
+   "type": "B1",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 4898.5,
+     "to": 4901.5
+    },
+    {
+     "from": 4876.0,
+     "to": 4925.0
+    }
+   ],
+   "zooms": [],
+   "payoff": 4892.0,
+   "why": "Walks into the cop station like nothing's wrong, gets tackled",
+   "cold_open": true,
+   "look": "Acalm"
+  },
+  {
+   "id": "c03b",
+   "title": "He tried to act casual at the police station",
+   "type": "B1",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 4898.5,
+     "to": 4901.5
+    },
+    {
+     "from": 4889.0,
+     "to": 4925.0
+    }
+   ],
+   "zooms": [],
+   "payoff": 4892.0,
+   "why": "Walks into the cop station like nothing's wrong, gets tackled",
+   "cold_open": true,
+   "look": "Acalm"
+  }
+ ]
+}

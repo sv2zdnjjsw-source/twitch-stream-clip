@@ -1,0 +1,22 @@
+{
+ "platform": "twitch",
+ "url": "https://www.twitch.tv/videos/2935183263",
+ "vod_id": "2935183263",
+ "fetched_at": 1795939083.300006,
+ "kind": "vod",
+ "id": "2935183263",
+ "title": "🌴DAY 3 PLAYING GTA 6 TILL I COMPLETE IT 🌴 LIVE 24/7 🌴 !sub !comm",
+ "channel": "Marlon",
+ "channel_handle": "marlon",
+ "live": false,
+ "start_ts": 1795199467,
+ "duration": 82758,
+ "created": 1795939087.0613441,
+ "link": "https://www.twitch.tv/videos/2935183263",
+ "cam": [
+  0,
+  0,
+  560,
+  315
+ ]
+}

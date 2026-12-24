@@ -1,0 +1,20 @@
+{
+ "clips": [
+  {
+   "id": "c1",
+   "look": "TTfullC",
+   "title": "LACY PAID [$50] IN FEES ON A $120 MEAL",
+   "type": "A7",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 0,
+     "to": 31
+    }
+   ],
+   "zooms": [],
+   "payoff": 14,
+   "why": "top clip"
+  }
+ ]
+}

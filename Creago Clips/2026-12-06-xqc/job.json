@@ -1,0 +1,23 @@
+{
+ "platform": "twitch",
+ "url": "https://www.twitch.tv/videos/2950296697",
+ "vod_id": "2950296697",
+ "fetched_at": 1796579060.205957,
+ "kind": "vod",
+ "id": "2950296697",
+ "title": "🤡LIVE🤡CLICK🤡HERE🤡LOCK IN🤡DRAMA🤡NEWS🤡VIDEOS🤡RAGEBAIT FREE🤡BROADCAST🤡GAMES🤡REACTS🤡STUFF🤡",
+ "channel": "xQc",
+ "channel_handle": "xqc",
+ "live": false,
+ "start_ts": 1796500352,
+ "duration": 54075,
+ "created": 1796579062.2504208,
+ "link": "https://www.twitch.tv/videos/2950296697",
+ "cam": [
+  0,
+  0,
+  440,
+  345
+ ],
+ "game_cx": 960
+}

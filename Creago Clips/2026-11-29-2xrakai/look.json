@@ -1,0 +1,19 @@
+{
+ "name": "B",
+ "label": "Whole stream over a blur",
+ "note": "The full stream picture (game, facecam and overlay) in the middle; nothing is cropped away.",
+ "layout": "whole",
+ "whole": {
+  "y": 560,
+  "h": 810,
+  "x": "auto"
+ },
+ "heading": {
+  "style": "box",
+  "y": 380
+ },
+ "captions": {
+  "on": false,
+  "y": 1470
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "platform": "kick",
+ "url": "https://kick.com/xqc",
+ "login": "xqc",
+ "fetched_at": 1795931843.6446834,
+ "title": "🤖LIVE🤖CLICK🤖HERE🤖BACK IN VICE CITY🤖COOL🤖DRAMA🤖NEWS🤖VIDEOS🤖REACTS🤖GAMES🤖STUFF🤖LOCK IT IN🤖CUZZO🤖 2026-11-29 05:57",
+ "channel": "xQc",
+ "channel_handle": "xqc",
+ "live": true,
+ "start_ts": 1795902850,
+ "duration": 1428.6243897247314,
+ "kind": "record",
+ "live_url": "https://kick.com/xqc",
+ "created": 1795931844.945111,
+ "link": "https://kick.com/xqc",
+ "recording": true,
+ "rec_pid": 353,
+ "rec_start": 1795931848.601561,
+ "cam": [
+  0,
+  293,
+  424,
+  332
+ ]
+}

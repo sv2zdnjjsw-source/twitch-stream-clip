@@ -1,0 +1,25 @@
+{
+ "name": "CamBig",
+ "label": "Streamer on top, game below",
+ "note": "What most clipping campaign briefs ask for (facecam above the gameplay).",
+ "layout": "stack_cam_top",
+ "split": 1350,
+ "heading": {
+  "style": "box",
+  "y": "seam"
+ },
+ "captions": {
+  "on": true,
+  "y": 1550,
+  "size": 140,
+  "words": 2,
+  "uppercase": true,
+  "font": "Poppins Black",
+  "color": "#FFFFFF",
+  "live_color": "#39FF5C",
+  "accent_color": "#FFE600",
+  "outline": 12
+ },
+ "zoom": 0,
+ "shake": false
+}

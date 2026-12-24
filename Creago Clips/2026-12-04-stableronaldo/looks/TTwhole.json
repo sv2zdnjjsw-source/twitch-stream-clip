@@ -1,0 +1,37 @@
+{
+ "name": "TTwhole",
+ "label": "Whole IRL picture, TT captions",
+ "note": "What most clipping campaign briefs ask for (facecam above the gameplay).",
+ "layout": "whole",
+ "heading": {
+  "style": "outline",
+  "y": 330,
+  "hide_after": 0,
+  "size": 62,
+  "max_lines": 2,
+  "font": "Anton-Regular.ttf",
+  "uppercase": true,
+  "text_color": "#FFFFFF",
+  "accent_color": "#C8FF2E"
+ },
+ "captions": {
+  "on": true,
+  "y": 1500,
+  "size": 118,
+  "words": 2,
+  "uppercase": true,
+  "font": "Anton",
+  "color": "#FFFFFF",
+  "live_color": "#FFFFFF",
+  "accent_color": "#C8FF2E",
+  "outline": 8
+ },
+ "zoom": 0,
+ "shake": false,
+ "lift": 1.0,
+ "whole": {
+  "y": 560,
+  "h": 810,
+  "x": "auto"
+ }
+}

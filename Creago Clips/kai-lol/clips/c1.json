@@ -1,0 +1,89 @@
+{
+ "clip": {
+  "id": "c1",
+  "look": "TTv2nc",
+  "title": "KAI CRASHED INTO A [COP CAR] IN GTA 6",
+  "type": "A7",
+  "tighten": false,
+  "parts": [
+   {
+    "from": 10.8,
+    "to": 13.4
+   },
+   {
+    "from": 2.5,
+    "to": 19.3
+   }
+  ],
+  "zooms": [],
+  "payoff": 6,
+  "why": "proven clip"
+ },
+ "look": "TTv2",
+ "layout": "stack_cam_top",
+ "duration": 19.4,
+ "timeline": [
+  [
+   10.8,
+   13.4,
+   0.0
+  ],
+  [
+   2.5,
+   19.3,
+   2.6
+  ]
+ ],
+ "cam": [
+  2,
+  322,
+  204,
+  236
+ ],
+ "captions": [
+  [
+   0.6,
+   "YO"
+  ],
+  [
+   1.2,
+   "WHAT"
+  ],
+  [
+   1.8,
+   "THE"
+  ],
+  [
+   1.96,
+   "FUCK"
+  ],
+  [
+   4.47,
+   "Oh"
+  ],
+  [
+   4.97,
+   "my"
+  ],
+  [
+   5.15,
+   "god"
+  ],
+  [
+   11.5,
+   "YO"
+  ],
+  [
+   12.1,
+   "WHAT"
+  ],
+  [
+   12.7,
+   "THE"
+  ],
+  [
+   12.86,
+   "FUCK"
+  ]
+ ]
+}

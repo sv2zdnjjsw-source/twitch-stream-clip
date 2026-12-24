@@ -1,0 +1,31 @@
+{
+ "clip": {
+  "id": "c01",
+  "title": "New house, new [dance] 🔥",
+  "type": "A2",
+  "tighten": false,
+  "parts": [
+   {
+    "from": 2062.0,
+    "to": 2094.0
+   }
+  ],
+  "zooms": [
+   2075.0
+  ],
+  "payoff": 2075.0,
+  "why": "The whole crew breaks out dancing in the empty new house"
+ },
+ "look": "B",
+ "layout": "whole",
+ "duration": 32.0,
+ "timeline": [
+  [
+   2062.0,
+   2094.0,
+   0.0
+  ]
+ ],
+ "cam": null,
+ "captions": []
+}

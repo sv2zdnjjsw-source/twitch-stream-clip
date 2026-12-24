@@ -1,0 +1,30 @@
+# Media and downloads: large, and the streams belong to the streamers
+src1216/
+*.mp4
+*.ts
+*.wav
+*.mp3
+*.jpg
+*.png
+
+# Job folders: keep only the editing settings, not generated work
+Creago Clips/**
+!Creago Clips/*/
+!Creago Clips/*/job.json
+!Creago Clips/*/edl.json
+!Creago Clips/*/look.json
+!Creago Clips/*/POST.md
+!Creago Clips/*/candidates*.json
+!Creago Clips/*/looks/
+!Creago Clips/*/looks/*.json
+!Creago Clips/*/clips/
+!Creago Clips/*/clips/*.json
+
+# Logs, secrets and local files
+*.log
+*.bak
+.env
+.env.*
+*.pem
+*.key
+__pycache__/

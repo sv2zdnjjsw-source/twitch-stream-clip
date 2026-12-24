@@ -1,0 +1,24 @@
+{
+ "clips": [
+  {
+   "id": "c1",
+   "look": "TTv2nc",
+   "title": "COLE PALMER COOKED SPEED [9-3]",
+   "type": "A7",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 8.5,
+     "to": 11.0
+    },
+    {
+     "from": 3.0,
+     "to": 27.0
+    }
+   ],
+   "zooms": [],
+   "payoff": 20,
+   "why": "7.6k clip, celeb"
+  }
+ ]
+}

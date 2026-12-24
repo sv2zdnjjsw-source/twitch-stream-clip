@@ -1,0 +1,20 @@
+{
+ "platform": "file",
+ "kind": "file",
+ "url": "/tmp/claude-0/-home-user/92aa3c27-2974-5db1-a373-52ccfa7151ad/scratchpad/dl/jyn-krill.mp4",
+ "fetched_at": 1796734346.433792,
+ "title": "jyn-krill",
+ "channel": "",
+ "live": false,
+ "start_ts": null,
+ "duration": 44.0,
+ "created": 1796734368.8595824,
+ "link": "/tmp/claude-0/-home-user/92aa3c27-2974-5db1-a373-52ccfa7151ad/scratchpad/dl/jyn-krill.mp4",
+ "cam": [
+  0,
+  655,
+  566,
+  385
+ ],
+ "game_cx": 960
+}

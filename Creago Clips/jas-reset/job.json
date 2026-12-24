@@ -1,0 +1,20 @@
+{
+ "platform": "file",
+ "kind": "file",
+ "url": "/home/user/src1216/jas-reset.mp4",
+ "fetched_at": 1797425445.720989,
+ "title": "jas-reset",
+ "channel": "",
+ "live": false,
+ "start_ts": null,
+ "duration": 60.0,
+ "created": 1797425460.618005,
+ "link": "/home/user/src1216/jas-reset.mp4",
+ "game_cx": 900,
+ "cam": [
+  1490,
+  480,
+  430,
+  290
+ ]
+}

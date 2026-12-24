@@ -1,0 +1,45 @@
+{
+ "clip": {
+  "id": "c1",
+  "look": "TTfullC",
+  "title": "SPEED JOINED A [DANCE BATTLE] WITH SPIDER-MAN",
+  "type": "A7",
+  "tighten": false,
+  "parts": [
+   {
+    "from": 20.0,
+    "to": 56.0
+   }
+  ],
+  "zooms": [],
+  "payoff": 45,
+  "why": "top 7d clip"
+ },
+ "look": "TTfull",
+ "layout": "full",
+ "duration": 36.0,
+ "timeline": [
+  [
+   20.0,
+   45.75,
+   0.0
+  ],
+  [
+   45.75,
+   46.5,
+   25.75
+  ],
+  [
+   46.5,
+   55.5,
+   26.5
+  ],
+  [
+   55.5,
+   56.0,
+   35.5
+  ]
+ ],
+ "cam": null,
+ "captions": []
+}

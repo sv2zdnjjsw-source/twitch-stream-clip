@@ -1,0 +1,24 @@
+{
+ "clips": [
+  {
+   "id": "c1",
+   "look": "TTv2nc",
+   "title": "JYNXZI FOUND A SECRET [EASTER EGG] ON TOP OF THE CITY",
+   "type": "A7",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 0.8,
+     "to": 8.0
+    },
+    {
+     "from": 13.5,
+     "to": 27.4
+    }
+   ],
+   "zooms": [],
+   "payoff": 16.0,
+   "why": "finds a bird egg at the top of a tower, drops it on the city"
+  }
+ ]
+}

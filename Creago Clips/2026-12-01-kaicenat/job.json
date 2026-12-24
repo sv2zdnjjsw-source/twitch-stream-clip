@@ -1,0 +1,23 @@
+{
+ "platform": "twitch",
+ "url": "https://www.twitch.tv/videos/2945762113",
+ "vod_id": "2945762113",
+ "fetched_at": 1796147053.1651807,
+ "kind": "vod",
+ "id": "2945762113",
+ "title": "Offline !socials !reddit !discord",
+ "channel": "KaiCenat",
+ "channel_handle": "kaicenat",
+ "live": false,
+ "start_ts": 1796086912,
+ "duration": 20312,
+ "created": 1796147060.6634936,
+ "link": "https://www.twitch.tv/videos/2945762113",
+ "cam": [
+  0,
+  350,
+  426,
+  230
+ ],
+ "game_cx": 960
+}

@@ -1,0 +1,32 @@
+{
+ "clip": {
+  "id": "c05",
+  "title": "She REALLY wanted that $1,000 😭",
+  "type": "E3",
+  "tighten": false,
+  "parts": [
+   {
+    "from": 9199.0,
+    "to": 9234.0
+   }
+  ],
+  "zooms": [
+   9211.0,
+   9216.0
+  ],
+  "payoff": 9211.0,
+  "why": "A guest dives to the floor for the last chair, the room loses it"
+ },
+ "look": "B",
+ "layout": "whole",
+ "duration": 35.0,
+ "timeline": [
+  [
+   9199.0,
+   9234.0,
+   0.0
+  ]
+ ],
+ "cam": null,
+ "captions": []
+}

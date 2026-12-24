@@ -1,0 +1,20 @@
+{
+ "platform": "file",
+ "kind": "file",
+ "url": "/home/user/src1216/spd-crash.mp4",
+ "fetched_at": 1797425697.5722234,
+ "title": "spd-crash",
+ "channel": "",
+ "live": false,
+ "start_ts": null,
+ "duration": 29.98,
+ "created": 1797425708.019356,
+ "link": "/home/user/src1216/spd-crash.mp4",
+ "game_cx": 1040,
+ "cam": [
+  0,
+  440,
+  390,
+  260
+ ]
+}

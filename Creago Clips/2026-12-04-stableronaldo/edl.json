@@ -1,0 +1,53 @@
+{
+ "clips": [
+  {
+   "id": "s1",
+   "title": "Speed asked Ron for an [airport] for his Asia tour",
+   "type": "A7",
+   "look": "TTv2",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 1253.8,
+     "to": 1272.0,
+     "blur_game": true
+    },
+    {
+     "from": 1283.3,
+     "to": 1297.5
+    }
+   ],
+   "zooms": [],
+   "payoff": 1288.9,
+   "why": "flexes fake private-jet connections, then announces a Cherry Hill tour"
+  },
+  {
+   "id": "d1",
+   "look": "TTwhole120",
+   "title": "THEY OFFERED [$25,000] EACH TO PLAY ONE GAME WITH DRAKE",
+   "type": "A7",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 4120.2,
+     "to": 4131.3
+    },
+    {
+     "from": 4134.0,
+     "to": 4138.3
+    },
+    {
+     "from": 4159.4,
+     "to": 4165.2
+    },
+    {
+     "from": 4167.9,
+     "to": 4177.2
+    }
+   ],
+   "zooms": [],
+   "payoff": 4161,
+   "why": "call asking to play with Drake, offer $25K each"
+  }
+ ]
+}

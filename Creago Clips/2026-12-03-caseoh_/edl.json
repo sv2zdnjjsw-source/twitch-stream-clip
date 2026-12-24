@@ -1,0 +1,144 @@
+{
+ "clips": [
+  {
+   "id": "co1",
+   "title": "CaseOh's new boss is [rude] to him",
+   "type": "A7",
+   "look": "TTctx",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 11962.2,
+     "to": 11975.9
+    },
+    {
+     "from": 12010.0,
+     "to": 12031.0
+    }
+   ],
+   "zooms": [],
+   "payoff": 12029.0,
+   "why": "petty comeback to a rude boss, relatable job rage"
+  },
+  {
+   "id": "co2",
+   "title": "CaseOh begged him [not] to help the stranger",
+   "type": "A4",
+   "look": "TTctx",
+   "tighten": false,
+   "parts": [
+    {
+     "from": 13065.4,
+     "to": 13094.6
+    },
+    {
+     "from": 13096.6,
+     "to": 13100.0
+    },
+    {
+     "from": 13108.4,
+     "to": 13110.6
+    }
+   ],
+   "zooms": [],
+   "payoff": 13084.5,
+   "why": "predicts the customer's death, begs, RIP"
+  },
+  {
+   "id": "co3",
+   "title": "CaseOh got [jumpscared] on his night shift",
+   "type": "A2",
+   "look": "TTctx",
+   "tighten": false,
+   "cold_open": true,
+   "parts": [
+    {
+     "from": 13347.5,
+     "to": 13352.6
+    },
+    {
+     "from": 13313.0,
+     "to": 13319.0
+    },
+    {
+     "from": 13331.5,
+     "to": 13352.8
+    }
+   ],
+   "zooms": [],
+   "payoff": 13348.5,
+   "why": "horror build-up then jumpscare"
+  },
+  {
+   "id": "co4",
+   "title": "The killer walked right [past] CaseOh",
+   "type": "A1",
+   "look": "TTctx",
+   "tighten": false,
+   "cold_open": true,
+   "parts": [
+    {
+     "from": 13588.5,
+     "to": 13591.2
+    },
+    {
+     "from": 13560.8,
+     "to": 13575.0
+    },
+    {
+     "from": 13582.2,
+     "to": 13597.9
+    }
+   ],
+   "zooms": [],
+   "payoff": 13589.0,
+   "why": "hiding from the killer, then roasts him"
+  },
+  {
+   "id": "co5",
+   "title": "CaseOh's trick for [slow] shifts at work",
+   "type": "A7",
+   "look": "TTctx",
+   "tighten": false,
+   "cold_open": false,
+   "parts": [
+    {
+     "from": 12501.0,
+     "to": 12527.2
+    },
+    {
+     "from": 12560.9,
+     "to": 12569.9
+    }
+   ],
+   "zooms": [],
+   "payoff": 12568.5,
+   "why": "relatable lazy-at-work tip, then creepy woods"
+  },
+  {
+   "id": "co6",
+   "title": "CaseOh asked who watches him [at work]",
+   "type": "A7",
+   "look": "TTctx",
+   "tighten": false,
+   "cold_open": true,
+   "parts": [
+    {
+     "from": 12258.6,
+     "to": 12261.9
+    },
+    {
+     "from": 12157.5,
+     "to": 12167.6
+    },
+    {
+     "from": 12243.7,
+     "to": 12262.0
+    }
+   ],
+   "zooms": [],
+   "payoff": 12259.5,
+   "why": "chat exposes themselves, relatable"
+  }
+ ]
+}
